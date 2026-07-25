@@ -34,5 +34,13 @@ public class WordMatch{
    
 }
 
+/* 
+-------EXPLANATION-------- 
 
+This Java class controls the process of playing a word matching game, which involves scoring and comparison of two different guesses against a secret word.
+A score for a guess is determined by counting the number of occurrences of that guess within the secret word, including overlapping occurrences. 
+In order to give extra credit to players who guess hard and long words, the score of a guess is multiplied by the square of the length of the guess.
+Whenever there is a need to compare two different guesses, the program picks the guess with the highest computed score. 
+In case of ties between two different guesses, the decision is made based on their alphabetical order.
+*/
 
